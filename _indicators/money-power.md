@@ -4,16 +4,17 @@ description: Explore the Crypto4light Money Power TradingView indicator. Learn
   how to analyze market activity, money flow dynamics and potential trading
   opportunities.
 permalink: /indicators/money-power/
+access: PREMIUM
 keywords:
   - Money Power Indicator
   - TradingView Money Flow Indicator
   - Crypto Money Flow Analysis
   - Market Activity Indicator
   - Crypto Trading Indicators
-image: /assets/images/uploads/mp.png
-tradingview_url: https://www.tradingview.com/script/ClVRlrLH-Crypto4light-Money-Power/
 layout: indicator
 order: 3
+image: /assets/images/uploads/mp.png
+tradingview_url: https://www.tradingview.com/script/ClVRlrLH-Crypto4light-Money-Power/
 ---
 ## Money Power – Volume Flow & Whale Activity Indicator
 
