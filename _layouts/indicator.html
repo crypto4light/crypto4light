@@ -32,15 +32,35 @@ layout: default
 
       </div>
     {% elsif page.access == "PREMIUM" %}
-      <div class="indicator-access">
+      <div class="indicator-access indicator-access-premium">
 
-        <a
-          href="https://t.me/crypto4lightfounder"
-          class="indicator-access-button indicator-access-button-premium"
-          target="_blank"
-          rel="noopener noreferrer">
-          GET ACCESS <span>↗</span>
-        </a>
+        <div class="premium-option">
+          <a
+            href="https://www.tradingview.com/scripts/marketplace/Crypto4light/"
+            class="indicator-access-button indicator-access-button-premium"
+            target="_blank"
+            rel="noopener noreferrer">
+            GET ON TRADINGVIEW <span>↗</span>
+          </a>
+
+          <span class="premium-option-info">
+            Card · PayPal · Available payment methods
+          </span>
+        </div>
+
+        <div class="premium-option">
+          <a
+            href="https://t.me/crypto4lightfounder"
+            class="indicator-access-button indicator-access-button-crypto"
+            target="_blank"
+            rel="noopener noreferrer">
+            PAY WITH CRYPTO <span>↗</span>
+          </a>
+
+          <span class="premium-option-info">
+            Contact us for direct purchase
+          </span>
+        </div>
 
         <div class="indicator-premium-info">
           <span>Full access to all 9 Premium Indicators.</span>
@@ -206,6 +226,21 @@ layout: default
 
 /* PREMIUM ACCESS */
 
+.indicator-access-premium {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.35fr;
+  align-items: start;
+  gap: 12px 20px;
+}
+
+.premium-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 0;
+}
+
 .indicator-access-button-premium {
   background: #16A34A;
   color: #FFFFFF !important;
@@ -214,6 +249,22 @@ layout: default
 .indicator-access-button-premium:hover {
   background: #15803D;
   color: #FFFFFF !important;
+}
+
+.indicator-access-button-crypto {
+  background: #E58A24;
+  color: #FFFFFF !important;
+}
+
+.indicator-access-button-crypto:hover {
+  background: #C87518;
+  color: #FFFFFF !important;
+}
+
+.premium-option-info {
+  color: #AAB3BF;
+  font-size: 11px;
+  line-height: 1.4;
 }
 
 .indicator-premium-info {
@@ -361,6 +412,13 @@ layout: default
   .indicator-access-button {
     width: auto;
     padding: 10px 15px;
+  }
+
+  .indicator-access-premium {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
   }
 }
 </style>
