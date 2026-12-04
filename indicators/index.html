@@ -18,25 +18,43 @@ permalink: /indicators/
       Better tools don't guarantee profits — how you use them matters.
     </p>
 
-    <!-- PREMIUM ACCESS CTA -->
+    <!-- PREMIUM ACCESS BANNER -->
     <div class="indicator-cta">
 
-      <a
-        class="indicator-cta-button"
-        href="https://t.me/crypto4lightfounder"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GET ACCESS →
-      </a>
+      <div class="premium-option">
+        <a
+          class="indicator-cta-button indicator-cta-button-tradingview"
+          href="https://www.tradingview.com/scripts/marketplace/Crypto4light/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GET ON TRADINGVIEW <span>↗</span>
+        </a>
 
-      <span class="indicator-cta-discount">
-        🔥 10% OFF
-      </span>
+        <span class="premium-option-info">
+          Card · PayPal · Available payment methods
+        </span>
+      </div>
 
-      <span class="indicator-cta-code">
-        Use code: <strong>4LIGHT</strong>
-      </span>
+      <div class="premium-option">
+        <a
+          class="indicator-cta-button indicator-cta-button-crypto"
+          href="https://t.me/crypto4lightfounder"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          PAY WITH CRYPTO <span>↗</span>
+        </a>
+
+        <span class="premium-option-info">
+          Contact us for direct purchase
+        </span>
+      </div>
+
+      <div class="indicator-cta-info">
+        <span>Full access to all 9 Premium Indicators.</span>
+        <span>Use code <strong class="indicator-cta-code">4LIGHT</strong> and get <strong>10% OFF</strong> your purchase.</span>
+      </div>
 
     </div>
 
@@ -112,56 +130,93 @@ permalink: /indicators/
   text-align: center;
 }
 
-/* PREMIUM ACCESS CTA */
+/* PREMIUM ACCESS BANNER */
 
 .indicator-cta {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.35fr;
+  align-items: start;
   gap: 12px 20px;
-  margin: 17px auto 0;
+  margin: 17px 0 0;
+  padding: 12px 15px;
+  background: #15191F;
+  border: 1px solid #303640;
+  border-radius: 9px;
+}
+
+.premium-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 0;
 }
 
 .indicator-cta-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 20px;
-  background: #16A34A;
-  border: 1px solid #16A34A;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 10px 17px;
+  border: 1px solid transparent;
   border-radius: 6px;
   color: #FFFFFF;
   font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .5px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
   text-decoration: none;
-  transition: background .2s, border-color .2s, transform .2s;
+  transition: background .2s ease;
 }
 
-.indicator-cta-button:hover {
+.indicator-cta-button span {
+  font-size: 15px;
+}
+
+.indicator-cta-button-tradingview {
+  background: #16A34A;
+  border-color: #16A34A;
+}
+
+.indicator-cta-button-tradingview:hover {
   background: #15803D;
   border-color: #15803D;
   color: #FFFFFF;
-  transform: translateY(-2px);
 }
 
-.indicator-cta-discount {
-  color: #F0F3F6;
-  font-size: 13px;
-  font-weight: 700;
-  white-space: nowrap;
+.indicator-cta-button-crypto {
+  background: #E58A24;
+  border-color: #E58A24;
 }
 
-.indicator-cta-code {
-  color: #929EAC;
-  font-size: 13px;
-  white-space: nowrap;
+.indicator-cta-button-crypto:hover {
+  background: #C87518;
+  border-color: #C87518;
+  color: #FFFFFF;
 }
 
-.indicator-cta-code strong {
+.premium-option-info {
+  color: #AAB3BF;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.indicator-cta-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #AAB3BF;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.indicator-cta-info strong {
+  color: #FFFFFF;
+  font-weight: 800;
+}
+
+.indicator-cta-info .indicator-cta-code {
   color: #FFD43B;
-  font-weight: 700;
 }
 
 /* INDICATOR GALLERY */
@@ -286,6 +341,14 @@ permalink: /indicators/
   .indicator-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .indicator-cta {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .indicator-cta-info {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 600px) {
@@ -294,16 +357,15 @@ permalink: /indicators/
   }
 
   .indicator-cta {
-    gap: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 12px;
   }
 
   .indicator-cta-button {
-    padding: 9px 15px;
-  }
-
-  .indicator-cta-discount,
-  .indicator-cta-code {
-    font-size: 12px;
+    padding: 10px 15px;
   }
 }
 
