@@ -1,6 +1,7 @@
 ---
 title: "How to Store Cryptocurrency Safely: Keystone Hardware Wallet Guide"
 date: 2026-12-07
+youtube_id: OEDQjCnPBDM
 description: Learn how to set up a Keystone hardware wallet and secure your
   cryptocurrency using cold storage. This step-by-step tutorial covers wallet
   initialization, recovery phrase protection, device setup, software wallet
