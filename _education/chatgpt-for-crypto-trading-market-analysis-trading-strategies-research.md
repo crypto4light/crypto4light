@@ -1,6 +1,7 @@
 ---
 title: "ChatGPT for Crypto Trading: Market Analysis, Trading Strategies & Research"
 date: 2026-12-14
+youtube_id: -OBP9NRbgpg
 description: Learn how to use ChatGPT for crypto trading, including market
   analysis, technical research, trading strategies, risk management, and
   cryptocurrency research with AI.
