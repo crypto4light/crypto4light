@@ -8,8 +8,56 @@
   <meta name="p:domain_verify" content="bcde3d0a73ff7252e454e6a12c39f16d"/>
 
   <meta name="robots" content="index, follow">
+
   <link rel="icon" type="image/png" href="/assets/images/crypto4light-logo.png">
   <link rel="stylesheet" href="/assets/css/style.css">
+
+  {% comment %}
+    CRYPTO4LIGHT SEO AND SOCIAL PREVIEW SETTINGS
+    Priority:
+    1. YouTube thumbnail
+    2. Page-specific image
+    3. Default Crypto4light OG image
+  {% endcomment %}
+
+  {% assign seo_title = page.title | default: site.title %}
+  {% assign seo_description = page.description | default: page.excerpt_text | default: site.description | strip_html | normalize_whitespace %}
+
+  {% if page.youtube_id %}
+    {% assign seo_image = page.youtube_id | prepend: "https://i.ytimg.com/vi/" | append: "/hqdefault.jpg" %}
+  {% elsif page.image %}
+    {% assign seo_image = page.image | absolute_url %}
+  {% else %}
+    {% assign seo_image = "/assets/images/crypto4light-og-image.png" | absolute_url %}
+  {% endif %}
+
+  {% assign seo_url = page.url | absolute_url %}
+
+  <!-- Primary SEO -->
+  <title>{{ seo_title | escape }}</title>
+  <meta name="description" content="{{ seo_description | escape }}">
+  <link rel="canonical" href="{{ seo_url }}">
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Crypto4light">
+  <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ seo_title | escape }}">
+  <meta property="og:description" content="{{ seo_description | escape }}">
+  <meta property="og:url" content="{{ seo_url }}">
+  <meta property="og:image" content="{{ seo_image | escape }}">
+  <meta property="og:image:alt" content="{{ seo_title | escape }}">
+
+  {% if page.date %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% endif %}
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ seo_title | escape }}">
+  <meta name="twitter:description" content="{{ seo_description | escape }}">
+  <meta name="twitter:image" content="{{ seo_image | escape }}">
+  <meta name="twitter:image:alt" content="{{ seo_title | escape }}">
 
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-365LSGD6CT"></script>
@@ -17,12 +65,10 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-365LSGD6CT');
   </script>
   <!-- End Google Analytics 4 -->
 
-  {% seo %}
 </head>
 
 <body>
