@@ -11,9 +11,10 @@ keywords:
   - Crypto Trading Indicator
   - Trading Signals
   - Crypto4light
+image: /assets/images/uploads/tradeon.png
+youtube_id: 0VtnkAY9l78
 layout: indicator
 order: 9
-image: /assets/images/uploads/tradeon.png
 tradingview_url: https://www.tradingview.com/script/dzbig6Rp-Crypto4light-TradeON/
 ---
 Crypto4light TradeON is a trading indicator designed to help traders identify potential entry and exit opportunities, manage open positions, and adapt their trading approach to different market conditions.
